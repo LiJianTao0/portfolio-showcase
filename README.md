@@ -1,6 +1,8 @@
-# ✏️ Lijiantao· 个人网站
+# ✏️ 李建涛 · 作品集展示
 
-手绘笔记本风格的翻书式个人网站。打开封面，像翻阅一本真实的素描本。
+手绘笔记本风格的翻书式作品集展示网站。打开封面，像翻阅一本真实的素描本。
+
+🔗 **在线访问**：https://lijiantao0.github.io/portfolio-showcase/
 
 > 📄 **说明**：本网站内容复刻自 [ITomPoland/ui-components](https://github.com/ITomPoland/ui-components)（原作者：Tomasz Szmajda），在原项目基础上进行了改造（全站中文化、内容模板化、去作者链接等），**仅作个人使用与学习**，无商业用途。感谢原作者的开源分享。
 >
@@ -31,6 +33,8 @@
 npm install        # 安装依赖
 npm run dev        # 启动开发服务器 → http://localhost:5173
 npm run build      # 生产构建 → dist/
+npm run pack       # 构建 + 打包部署 zip（portfolio-showcase.zip）
+npm run snapshot   # 源码快照（backups/）
 ```
 
 ## 📦 部署（GitHub Pages）
@@ -41,10 +45,11 @@ npm run build      # 生产构建 → dist/
 
 ## 📁 内容怎么改
 
-- 首页结构 / 书签 / 便签：`index.html`
-- 网格卡片标题与描述：`src/data/components.js`
-- 模板内容（标题、文字、图片）：对应 `components/` 目录下组件的 `preview.html` / `src/` 文件
-- 封面书名：`index.html` 的 `.cover-title`
+- **文字（封面 / 左页 / 书签 / 便签 / 页面标题 / 卡片编号与描述）**：`src/data/content.js`（全站文案总配置）
+- **卡片结构（分类、路径）**：`src/data/components.js`
+- **每张卡片里的内容**：对应 `components/<分类>/<卡片>/preview.html`
+- **图片**：`public/works/<卡片编号>/`（规范见 `public/works/README.md`）
+- 更详细的说明见 `使用说明.md`，AI 协作规则见 `AGENTS.md`
 
 ## 📌 待办
 
