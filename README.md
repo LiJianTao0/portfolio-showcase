@@ -53,6 +53,7 @@
 | ② | 顶部**书签**按分类翻页（首页 / 内容1–6），右侧**便签**切到作品展示或内容页 |
 | ③ | 点任意卡片 → 翻到**查看器页**，左边是实时预览，右边是「内容1–4」标签页 |
 | ④ | 右下角 `✕ Close` 合上笔记本，回到封面 |
+| ⑤ | 左下角 `? 使用说明` 弹出速查卡，一键跳到本自述文件的使用指南 |
 
 整站**纯前端**（无后端、无数据库、无需登录），所有内容写在源码里，改完重新构建并发布到 GitHub Pages 即生效。
 
@@ -96,6 +97,7 @@
 | `src/css/book.css` | 书本、封面、翻页样式 | 改封面标题字号/倾斜 |
 | `src/css/grid.css` | 卡片网格样式 | 改卡片大小/间距 |
 | `src/css/sidebar.css` | 顶部书签、右侧便签样式 | 改书签/便签外观 |
+| `src/css/help.css` | 左下角「使用说明」按钮与说明卡样式 | 改说明卡外观 |
 | `src/css/viewer.css`、`viewer-overrides.css` | 查看器（卡片内页）样式 | 改查看器外观 |
 | `src/css/mobile.css` | 手机端适配 | 改移动端表现 |
 | `components/` | 9 张卡片各自的页面（`index.html` 外壳 + `preview.html` 预览 + `src/` 样式脚本 + `viewer.js`） | ⭐ **内容填充主战场** |
@@ -141,6 +143,7 @@ npm run snapshot   # 源码快照 → backups/source-YYYYMMDD-HHmm.zip
 | 联系方式提示语 | `site.about.contactHint` | `想交流或了解更多？欢迎联系我 ☕` |
 | 联系方式按钮文字 | `site.about.contactLabel` | `联系方式` |
 | 右下角关闭按钮 | `index.html` 的 `#closeBookBtn` | `✕ Close` |
+| 左下角使用说明按钮与说明卡文案 | `site.help`（标题、5 条条目、小贴士、跳转链接） | 见 `content.js` |
 
 ### 2. 顶部书签
 
