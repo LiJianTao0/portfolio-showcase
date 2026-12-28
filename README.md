@@ -10,7 +10,7 @@
 ![Vanilla JS](https://img.shields.io/badge/Vanilla%20JS-no%20framework-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![Deployed on GitHub Pages](https://img.shields.io/badge/Deployed%20on-GitHub%20Pages-222222?style=flat-square&logo=github&logoColor=white)
 
-[**👉 在线体验**](https://lijiantao0.github.io/portfolio-showcase/)　·　[模板下载（Releases）](../../releases)　·　[使用说明](./使用说明.md)
+[**👉 在线体验**](https://lijiantao0.github.io/portfolio-showcase/)　·　[模板下载（Releases）](../../releases)
 
 </div>
 
@@ -68,7 +68,7 @@ npm run snapshot   # 源码快照（backups/）
 | 配色 / 字体 / 描边 | `src/css/base.css` 的 `:root` 变量 |
 | 翻页速度 | `src/js/animations.js`（封面 1.8s / 书签 2.0s / 查看器 2.5s） |
 
-更详细的说明见 [使用说明.md](./使用说明.md)。
+更详细的说明见项目源码里的 `使用说明.md`（本仓库只存放构建产物）。
 
 ## ☁️ 部署（GitHub Pages）
 
