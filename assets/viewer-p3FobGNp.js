@@ -1,6 +1,6 @@
 import{t as e}from"./rolldown-runtime-DK3Fl9T5.js";import{t}from"./gsap-D_956-p2.js";import"./marked.esm-Bmtv0uHa.js";import{t as n}from"./curved-arc-carousel-CSnACETF.js";var r=`# 个人内容输入模板\r
 \r
-这是你的**个人网站内容输入模板**。按照下面的结构，把内容填进去，就能生成你的个人主页。\r
+这是你的**作品集展示内容输入模板**。按照下面的结构，把内容填进去，就能生成你的作品集展示页。\r
 \r
 ## 一、个人介绍\r
 \r
