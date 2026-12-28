@@ -5,11 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>作品集展示</title>
     <!-- Use relative paths so it works fine with Vite base config -->
-    <script type="module" crossorigin src="./assets/main-CPpuyBM2.js"></script>
+    <script type="module" crossorigin src="./assets/main-DFapEO3e.js"></script>
     <link rel="modulepreload" crossorigin href="./assets/rolldown-runtime-DK3Fl9T5.js">
     <link rel="modulepreload" crossorigin href="./assets/modulepreload-polyfill-Dezn_h7o.js">
     <link rel="modulepreload" crossorigin href="./assets/gsap-D_956-p2.js">
-    <link rel="stylesheet" crossorigin href="./assets/style-Cw2JKmV-.css">
+    <link rel="stylesheet" crossorigin href="./assets/style-DbzLI72a.css">
   </head>
   <body>
     
@@ -290,6 +290,24 @@
       <h3>感谢提交！🎉</h3>
       <p>你的作品已提交审核，我们会尽快查看！📝✨</p>
       <button class="success-close-btn" id="successCloseBtn">关闭</button>
+    </div>
+
+    <!-- Help Button (bottom-left, sketchy style) -->
+    <button id="helpBtn" class="help-btn" type="button" title="查看使用说明">? 使用说明</button>
+
+    <!-- Help Modal (usage notes) -->
+    <div id="helpModal" class="help-modal" role="dialog" aria-modal="true" aria-labelledby="helpTitle" aria-hidden="true">
+      <div class="help-sheet" role="document">
+        <button id="helpCloseBtn" class="help-sheet-close" type="button" aria-label="关闭">✕</button>
+        <h3 id="helpTitle" class="help-title">使用说明</h3>
+        <p id="helpSubtitle" class="help-subtitle"></p>
+        <ul id="helpList" class="help-list"></ul>
+        <p id="helpTip" class="help-tip"></p>
+        <div class="help-actions">
+          <a id="helpLink" class="help-link" href="#" target="_blank" rel="noopener noreferrer">查看完整使用说明 ↗</a>
+          <button id="helpOkBtn" class="help-ok" type="button">关闭</button>
+        </div>
+      </div>
     </div>
 
     <!-- Close Book Button (bottom-right, sketchy style) -->
