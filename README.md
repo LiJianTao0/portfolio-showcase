@@ -11,7 +11,7 @@
 ![Deployed on GitHub Pages](https://img.shields.io/badge/Deployed%20on-GitHub%20Pages-222222?style=flat-square&logo=github&logoColor=white)
 ![License](https://img.shields.io/badge/upstream-MIT-blue?style=flat-square)
 
-[**👉 在线体验**](https://lijiantao0.github.io/portfolio-showcase/)　·　[**📦 模板下载**](../../releases)　·　[**📁 查看源码**](#-项目结构)
+[**👉 在线体验**](https://lijiantao0.github.io/portfolio-showcase/)　·　[**📦 模板下载**](https://github.com/LiJianTao0/portfolio-showcase/releases/latest)　·　[**📁 查看源码**](#-项目结构)
 
 </div>
 
@@ -345,7 +345,7 @@ A：编号就是 `content.js` 里 `site.cards` 的 `name`，想改成作品名�
 
 ## 📦 模板下载
 
-想拿这个网站当模板用？到本仓库 **[Releases（发行版）](../../releases)** 下载 `personal-website-template.zip`（无姓名的通用版），改个名字、换点内容就能部署成你自己的作品集展示。
+想拿这个网站当模板用？到本仓库 **[Releases（发行版）](https://github.com/LiJianTao0/portfolio-showcase/releases/latest)** 下载最新的 `portfolio-template.zip`（**template-v1.1**，无姓名的通用源码模板，内含使用说明与一键启动脚本），改个名字、换点内容就能部署成你自己的作品集展示。
 
 **改造成你自己的网站，最少只需三步：**
 
